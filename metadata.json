@@ -1,0 +1,6 @@
+{
+  "name": "VeloTrack Pro",
+  "description": "A production-ready bike trip tracker with offline-first storage, real-time metrics, and cloud synchronization.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["offline-storage", "location-tracking", "mapping"]
+}
